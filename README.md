@@ -58,5 +58,3 @@ This is a university group-project snapshot, not a production service. The portf
 ## Credits
 
 Developed collaboratively by **The Rejects**, QUT CAB302. The final game and later interface redesign are team work, not solely my own. Original repository: [Jae-QUT/CAB-302-Group-Project](https://github.com/Jae-QUT/CAB-302-Group-Project/). Acknowledgement to the CAB302 teaching team.
-
-No new license is asserted for this copy. Obtain team permission and confirm rights to bundled artwork and fonts before public redistribution.
